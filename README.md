@@ -22,8 +22,7 @@
 
 ### 🧠 About Me
 
-- 🎓 **B.Tech in Electrical & Computer Engineering** — **Shiv Nadar University**, Delhi-NCR (`2023 – 2027`)  
-  - **CGPA:** `8.03 / 10` *(up to 6th semester)* | **Dean's List:** Spring 2026 *(Top 10% of the department)*
+- 🎓 **B.Tech in Electrical & Computer Engineering** — **Shiv Nadar University**, Delhi-NCR (`2023 – 2027`) | **Dean's List:** Spring 2026 *(Top 10% of the department)*
 - 🏢 **Ex-Design Verification Trainee @ Cadence Design Systems, Noida** *(SSG CSG PCIe IP Team, May – Aug 2026)*
 - 🔬 Passionate about **RTL Design**, **UVM Verification IP**, **Metric-Driven Coverage Closure**, and **ASIC RTL-to-GDSII Flows**
 - 📄 **Research:** Two first/co-authored works under review at **IEEE VLSI TSA 2027 (DAT Track)** and **IEEE TPDS**
