@@ -35,8 +35,8 @@
 | Project | Stack & Tools | Key Highlights |
 |---|---|---|
 | **[AXI4 Full-Duplex DMA Verification & ASIC Synthesis](https://github.com/akshansh-05/axi4_vip)**<br/>*(RTL Core: [`axi4_rtl`](https://github.com/akshansh-05/axi4_rtl))* | `UVM 1800.2`, `SystemVerilog`, `Cadence Xcelium`, `IMC`, `Cadence Genus` | Built 3 reusable VIPs (`axi_mm`, `axis`, `dma_desc`), a 6-agent testbench, and a 5-stage scoreboard; closed **100% functional (172/172 bins)** & **97.13% post-waiver block** coverage across a 21-test vPlan; caught & fixed a premature status-retirement RTL bug; synthesized at **166.67 MHz (`+836 ps` slack, 0 DRVs)**. *Under review at IEEE VLSI TSA 2027.* |
-| **Deterministic Multi-GPU Reduction on a Custom NoC Accelerator** | `Verilog`, `SystemVerilog`, `Nexys A7 FPGA`, `Xilinx Vivado` | Co-designed a hardware accelerator & Network-on-Chip performing fixed-order multi-processor floating-point reductions for bit-identical results; deployed 2- & 4-processor configs on **Nexys A7 FPGA at 100 MHz**. *Under review at IEEE TPDS.* |
-| **Functional Verification of a Data Aligner Controller** | `UVM`, `AMBA APB`, `UVM RAL`, `Cadence Xcelium`, `SimVision` | Built a reusable UVM testbench with custom driver, monitor, scoreboard, and front-door/back-door **UVM RAL** model validating SIZE/OFFSET alignments, FIFO boundaries, and interrupts. |
+| **[Deterministic Multi-GPU Reduction on a Custom NoC Accelerator](https://github.com/akshansh-05/llm-non-determinism)** | `Verilog`, `SystemVerilog`, `Nexys A7 FPGA`, `Xilinx Vivado` | Co-designed a hardware accelerator & Network-on-Chip performing fixed-order multi-processor floating-point reductions for bit-identical results; deployed 2- & 4-processor configs on **Nexys A7 FPGA at 100 MHz**. *Under review at IEEE TPDS.* |
+| **[Functional Verification of a Data Aligner Controller](https://github.com/akshansh-05/aligner_uvm_env)** | `UVM`, `AMBA APB`, `UVM RAL`, `Cadence Xcelium`, `SimVision` | Built a reusable UVM testbench with custom driver, monitor, scoreboard, and front-door/back-door **UVM RAL** model validating SIZE/OFFSET alignments, FIFO boundaries, and interrupts. |
 
 ---
 
@@ -58,6 +58,7 @@
 <p>
   <img src="https://img.shields.io/badge/SystemVerilog-1F425F?style=flat-square"/>
   <img src="https://img.shields.io/badge/Verilog-1F425F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/C-1F425F?style=flat-square"/>
   <img src="https://img.shields.io/badge/UVM%201800.2-4B8BBE?style=flat-square"/>
   <img src="https://img.shields.io/badge/Constrained--Random%20DV-4B8BBE?style=flat-square"/>
   <img src="https://img.shields.io/badge/Coverage%20Closure-4B8BBE?style=flat-square"/>
