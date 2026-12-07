@@ -42,7 +42,7 @@
 
 ### 🏢 Experience
 
-**Design Verification Trainee — Cadence Design Systems, Noida**  
+**Design Verification Intern — Cadence Design Systems, Noida**  
 *SSG CSG PCIe IP Team | May 2026 – Aug 2026*
 
 - Drove the **end-to-end DV flow** for AMBA **APB5** Master and Slave designs: authored a comprehensive **vPlan** covering transfer types, protection attributes, and error scenarios.
