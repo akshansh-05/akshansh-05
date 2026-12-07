@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Akshansh Chaurasia 👋</h1>
-<h3 align="center">Digital Design & Verification Engineer | Ex-DV Trainee @ Cadence Design Systems</h3>
+<h3 align="center">Digital Design & Verification Engineer | Ex-Intern @ Cadence Design Systems</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=820&lines=SystemVerilog+%7C+UVM+1800.2+%7C+Coverage-Driven+Verification;Ex-Design+Verification+Trainee+%40+Cadence+Design+Systems;AXI4+Full-Duplex+DMA+VIP+%26+166.67+MHz+ASIC+Synthesis;2x+IEEE+Manuscripts+Under+Review+(VLSI+TSA+'27+%26+TPDS)" alt="Typing SVG" />
